@@ -1,0 +1,5 @@
+<svg viewBox="0 0 64 54" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#525d41" stroke-width="1.55" stroke-linejoin="round">
+<path d="M32 47Q13 26 32 2Q51 26 32 47Z"/>
+<path id="petal" d="M32 47Q10 41 11 11Q30 19 32 47ZM32 47Q10 52 1 25Q20 26 32 47Z"/>
+<use href="#petal" transform="translate(64 0) scale(-1 1)"/>
+</svg>
